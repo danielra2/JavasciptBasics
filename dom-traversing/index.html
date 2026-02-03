@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exersare DOM Traversing & Manipulation</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <div class="container">
+        <header id="main-header">
+            <h1 class="problema1">Exerciții DOM Traversing</h1>
+            <p>Site pentru practicare manipulare și traversare DOM</p>
+        </header>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#produse" class="nav-link">Produse</a></li>
+                <li><a href="#utilizatori" class="nav-link">Utilizatori</a></li>
+                <li><a href="#formular" class="nav-link">Formular</a></li>
+                <li><a href="#lista" class="nav-link">Liste</a></li>
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+            </ul>
+        </nav>
+        <div class="content">
+            <!-- Secțiune Produse -->
+            <section id="produse" class="section">
+                <h2>Catalog Produse</h2>
+                <p>Explorează colecția noastră de produse</p>
+                
+                <div class="card-grid" id="products-grid">
+                    <div class="card" data-category="electronice" data-price="2500">
+                        <span class="badge">Nou</span>
+                        <span class="badge">Popular</span>
+                        <h3 class="product-title">Laptop Gaming</h3>
+                        <p class="product-description">Procesor Intel i7, 16GB RAM, RTX 3060</p>
+                        <p class="price">2500 RON</p>
+                        <button class="add-to-cart1">Adaugă în coș</button>
+                    </div>
+                    
+                    <div class="card" data-category="electronice" data-price="1200">
+                        <span class="badge">Reducere</span>
+                        <h3 class="product-title">Telefon Samsung</h3>
+                        <p class="product-description">Galaxy S23, 256GB, 5G</p>
+                        <p class="price">1200 RON</p>
+                        <button class="add-to-cart">Adaugă în coș</button>
+                    </div>
+                    
+                    <div class="card" data-category="accesorii" data-price="150">
+                        <h3 class="product-title">Căști Wireless</h3>
+                        <p class="product-description">Noise cancelling, baterie 30h</p>
+                        <p class="price">150 RON</p>
+                        <button class="add-to-cart">Adaugă în coș</button>
+                    </div>
+                    
+                    <div class="card" data-category="electronice" data-price="800">
+                        <span class="badge">Nou</span>
+                        <h3 class="product-title">Tabletă iPad</h3>
+                        <p class="product-description">10.2 inch, 64GB, WiFi</p>
+                        <p class="price">800 RON</p>
+                        <button class="add-to-cart">Adaugă în coș</button>
+                    </div>
+                    
+                    <div class="card" data-category="accesorii" data-price="200">
+                        <span class="badge">Popular</span>
+                        <h3 class="product-title">Smartwatch</h3>
+                        <p class="product-description">Monitor ritm cardiac, GPS</p>
+                        <p class="price">200 RON</p>
+                        <button class="add-to-cart">Adaugă în coș</button>
+                    </div>
+                    
+                    <div class="card" data-category="periferice" data-price="300">
+                        <h3 class="product-title">Tastatură Mecanică</h3>
+                        <p class="product-description">RGB, switch-uri Cherry MX</p>
+                        <p class="price">300 RON</p>
+                        <button class="add-to-cart">Adaugă în coș</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Secțiune Utilizatori -->
+            <section id="utilizatori" class="section">
+                <h2>Tabel Utilizatori</h2>
+                <table id="users-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nume</th>
+                            <th>Email</th>
+                            <th>Departament</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-user-id="1" data-status="active">
+                            <td>1</td>
+                            <td class="user-name">Ion Popescu</td>
+                            <td class="user-email">ion.popescu@email.com</td>
+                            <td class="user-dept">IT</td>
+                            <td class="user-status">Activ</td>
+                        </tr>
+                        <tr data-user-id="2" data-status="active">
+                            <td>2</td>
+                            <td class="user-name">Maria Ionescu</td>
+                            <td class="user-email">maria.ionescu@email.com</td>
+                            <td class="user-dept">HR</td>
+                            <td class="user-status">Activ</td>
+                        </tr>
+                        <tr data-user-id="3" data-status="inactive">
+                            <td>3</td>
+                            <td class="user-name">Andrei Georgescu</td>
+                            <td class="user-email">andrei.georgescu@email.com</td>
+                            <td class="user-dept">Marketing</td>
+                            <td class="user-status">Inactiv</td>
+                        </tr>
+                        <tr data-user-id="4" data-status="active">
+                            <td>4</td>
+                            <td class="user-name">Elena Constantinescu</td>
+                            <td class="user-email">elena.constantinescu@email.com</td>
+                            <td class="user-dept">IT</td>
+                            <td class="user-status">Activ</td>
+                        </tr>
+                        <tr data-user-id="5" data-status="active">
+                            <td>5</td>
+                            <td class="user-name">Mihai Dumitrescu</td>
+                            <td class="user-email">mihai.dumitrescu@email.com</td>
+                            <td class="user-dept">Vânzări</td>
+                            <td class="user-status">Activ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Secțiune Formular -->
+            <section id="formular" class="section">
+                <h2>Formular de Contact</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nume complet:</label>
+                        <input type="text" id="name" name="name" placeholder="Introdu numele tău">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="exemplu@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Telefon:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0712345678">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="category">Categorie:</label>
+                        <select id="category" name="category">
+                            <option value="">Selectează o categorie</option>
+                            <option value="suport">Suport tehnic</option>
+                            <option value="vanzari">Vânzări</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="altele">Altele</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mesaj:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Scrie mesajul tău aici..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            Doresc să primesc newsletter
+                        </label>
+                    </div>
+                    
+                    <button type="submit">Trimite mesaj</button>
+                </form>
+            </section>
+
+            <!-- Secțiune Liste -->
+            <section id="lista" class="section list-container">
+                <h2>Liste Structurate</h2>
+                <ul id="main-list">
+                    <li class="list-item" data-priority="high">
+                        Tehnologii Frontend
+                        <ul class="sub-list">
+                            <li class="sub-item">HTML5</li>
+                            <li class="sub-item">CSS3</li>
+                            <li class="sub-item">JavaScript</li>
+                            <li class="sub-item">
+                                Framework-uri
+                                <ul>
+                                    <li>React</li>
+                                    <li>Angular</li>
+                                    <li>Vue.js</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="list-item" data-priority="medium">
+                        Tehnologii Backend
+                        <ul class="sub-list">
+                            <li class="sub-item">Node.js</li>
+                            <li class="sub-item">Python</li>
+                            <li class="sub-item">Java</li>
+                            <li class="sub-item">
+                                Baze de date
+                                <ul>
+                                    <li>MySQL</li>
+                                    <li>MongoDB</li>
+                                    <li>PostgreSQL</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="list-item" data-priority="low">
+                        DevOps
+                        <ul class="sub-list">
+                            <li class="sub-item">Docker</li>
+                            <li class="sub-item">Kubernetes</li>
+                            <li class="sub-item">CI/CD</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Secțiune Galerie -->
+            <section id="galerie" class="section">
+                <h2>Galerie Imagini</h2>
+                <div class="image-gallery" id="gallery">
+                    <div class="image-placeholder" data-img-id="1">🖼️</div>
+                    <div class="image-placeholder" data-img-id="2">🎨</div>
+                    <div class="image-placeholder" data-img-id="3">📷</div>
+                    <div class="image-placeholder" data-img-id="4">🌄</div>
+                    <div class="image-placeholder" data-img-id="5">🎭</div>
+                    <div class="image-placeholder" data-img-id="6">🎪</div>
+                </div>
+            </section>
+        </div>
+
+        <footer id="main-footer">
+            <p>&copy; 2025 DOM Practice Site. Toate drepturile rezervate.</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Despre</a>
+                <a href="#" class="footer-link">Contact</a>
+                <a href="#" class="footer-link">Confidențialitate</a>
+                <a href="#" class="footer-link">Termeni</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

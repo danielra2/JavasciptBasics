@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test JS Selectors</title>
+    <link rel="stylesheet" href="./style.css">
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Test JavaScript Selectors</h1>
+
+        <!-- Secțiune 1: Elemente cu ID-uri -->
+        <div class="section dn-1" id="section-ids">
+            <h2>1. Elemente cu ID-uri</h2>
+            <div id="main-content">Conținut principal</div>
+            <div id="sidebar">Bara laterală</div>
+            <div id="footer-info">Informații footer</div>
+        </div>
+
+        <!-- Secțiune 2: Elemente cu clase -->
+        <div class="section dn-1" id="section-classes">
+            <h2>2. Elemente cu clase</h2>
+            <div class="item">Element normal</div>
+            <div class="item active">Element activ</div>
+            <div class="item disabled">Element dezactivat</div>
+            <div class="item highlight">Element evidențiat</div>
+            <div class="item active highlight">Element activ și evidențiat</div>
+        </div>
+
+        <!-- Secțiune 3: Liste -->
+        <div class="section" id="section-lists">
+            <h2>3. Liste</h2>
+            <ul class="list-fruits">
+                <li>Măr</li>
+                <li class="active">Banană</li>
+                <li>Portocală</li>
+                <li class="highlight">Struguri</li>
+                <li>Kiwi</li>
+            </ul>
+            
+            <ol class="list-numbers">
+                <li>Primul element</li>
+                <li>Al doilea element</li>
+                <li>Al treilea element</li>
+            </ol>
+        </div>
+
+        <!-- Secțiune 4: Butoane -->
+        <div class="section" id="section-buttons">
+            <h2>4. Butoane</h2>
+            <button class="btn-primary" data-action="save">Salvează</button>
+            <button class="btn-secondary" data-action="cancel">Anulează</button>
+            <button class="btn-success" data-action="submit">Trimite</button>
+            <button class="btn-primary" disabled>Dezactivat</button>
+        </div>
+
+        <!-- Secțiune 5: Input-uri și forme -->
+        <div class="daniel" id="section-forms">
+            <h2>5. Input-uri și forme</h2>
+            <form id="test-form">
+                <input type="text" name="username" placeholder="Nume utilizator" class="input-field">
+                <input type="email" name="email" placeholder="Email" class="input-field" required>
+                <input type="password" name="password" placeholder="Parolă" class="input-field">
+                <input type="checkbox" name="remember" id="remember-me"> 
+                <label for="remember-me">Ține-mă minte</label>
+                <br><br>
+                <textarea name="message" placeholder="Mesaj" rows="4"></textarea>
+            </form>
+        </div>
+
+        <!-- Secțiune 6: Atribute personalizate (data-*) -->
+        <div class="laptop" id="section-data-attributes">
+            <h2>6. Atribute personalizate (data-*)</h2>
+            <div class="card" data-category="work" data-status="pending">
+                <div class="card-header">Task 1</div>
+                <div class="card-body">Finalizează raportul lunar</div>
+            </div>
+            <div class="card" data-category="important" data-status="completed">
+                <div class="card-header">Task 2</div>
+                <div class="card-body">Prezentare client</div>
+            </div>
+            <div class="card" data-category="personal" data-status="pending">
+                <div class="card-header">Task 3</div>
+                <div class="card-body">Programare doctor</div>
+            </div>
+        </div>
+
+        <!-- Secțiune 7: Tabel -->
+        <div class="section test" id="section-table">
+            <h2>7. Tabel</h2>
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nume</th>
+                        <th>Vârstă</th>
+                        <th>Oraș</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-id="1" class="row-user">
+                        <td>1</td>
+                        <td>Ion Popescu</td>
+                        <td>25</td>
+                        <td>București</td>
+                    </tr>
+                    <tr data-id="2" class="row-user active">
+                        <td>2</td>
+                        <td>Maria Ionescu</td>
+                        <td>30</td>
+                        <td>Cluj-Napoca</td>
+                    </tr>
+                    <tr data-id="3" class="row-user">
+                        <td>3</td>
+                        <td>Andrei Georgescu</td>
+                        <td>28</td>
+                        <td>Timișoara</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Secțiune 8: Link-uri -->
+        <div class="section" id="section-links">
+            <h2>8. Link-uri</h2>
+            <a href="https://google.com" class="external-link" target="_blank">Google</a>
+            <a href="#section-ids" class="internal-link">Salt la secțiune ID-uri</a>
+            <a href="mailto:test@example.com" class="email-link">Trimite email</a>
+            <a href="tel:+40123456789" class="phone-link">Apelează</a>
+        </div>
+
+        <!-- Secțiune 9: Elemente imbricate -->
+        <div class="section" id="section-nested">
+            <h2>9. Elemente imbricate</h2>
+            <div class="nested-parent">
+                <p>Părinte</p>
+                <div class="nested-child">
+                    <p>Copil 1</p>
+                    <div class="nested-grandchild">
+                        <span>Nepot 1</span>
+                    </div>
+                </div>
+                <div class="nested-child">
+                    <p>Copil 2</p>
+                    <div class="nested-grandchild">
+                        <span>Nepot 2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secțiune 10: Elemente cu multiple clase -->
+        <div class="section" id="section-multiple">
+            <h2>10. Combinații complexe</h2>
+            <div class="box item active" data-type="special">Box 1</div>
+            <div class="box item" data-type="normal">Box 2</div>
+            <div class="box item highlight" data-type="special">Box 3</div>
+            <span class="item disabled" data-type="normal">Span element</span>
+        </div>
+
+        <!-- Console pentru afișare rezultate -->
+        <div id="console">
+            <strong>Console Output:</strong><br>
+            Deschide Console-ul browserului (F12) și testează selectori!<br>
+            Exemple:<br>
+            - document.getElementById('main-content')<br>
+            - document.getElementsByClassName('item')<br>
+            - document.querySelector('.active')<br>
+            - document.querySelectorAll('[data-status="pending"]')<br>
+            - document.querySelector('#section-table tbody tr:nth-child(2)')
+        </div>
+    </div>
+
+   <script src="./app.js"></script>
+</body>
+</html>
